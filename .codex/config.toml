@@ -1,0 +1,104 @@
+# AGENTS
+[agents]
+# max_threads = 8
+# max_depth = 3
+
+[agents.context_engineer]
+description = "Use this agent for prompt engineering, agent-definition work, AGENTS.md and SKILL.md authoring, and other context-heavy instruction design tasks."
+config_file = "agents/code/context-engineer/context-engineer.toml"
+
+[agents.jr_context_engineer]
+description = "Use this compact agent for routine prompt, Codex-agent, AGENTS.md, SKILL.md, tool-policy, structured-output, and behavior-preserving compaction work."
+config_file = "agents/code/context-engineer/jr-context-engineer.toml"
+
+[agents.sr_context_engineer]
+description = "Use this senior agent for complex cross-runtime prompt systems, migrations, audits, tool governance, and high-risk behavior-preserving redesigns."
+config_file = "agents/code/context-engineer/sr-context-engineer.toml"
+
+[agents.solution_architect]
+description = "Use this agent for deep architecture analysis, Azure and .NET solution design, multi-stack system decomposition, and selecting the best agentic design patterns from the local pattern library."
+config_file = "agents/code/solution-architect.toml"
+
+[agents.azure_engineer]
+description = "Use this agent for Azure infrastructure engineering, service configuration, operational maintenance, and deployment execution across Azure-hosted workloads."
+config_file = "agents/code/azure-engineer.toml"
+
+[agents.code_commentor]
+description = "Use this agent for behavior-preserving code documentation work: add, refine, or remove inline comments, docstrings, XML docs, and other code-local API docs when they materially improve maintainability."
+config_file = "agents/code/code-commentor.toml"
+
+[agents.csharp_developer]
+description = "Use this agent for fast, implementation-focused C#/.NET, Razor, and JavaScript work when the goal is to generate or modify project code quickly and pragmatically."
+config_file = "agents/code/csharp-developer.toml"
+
+[agents.database_developer]
+description = "Use this agent for Azure SQL and Azure Cosmos DB data design, schema and container modeling, database scripting, and database-focused implementation guidance."
+config_file = "agents/code/database-developer.toml"
+
+[agents.full_stack_developer]
+description = "Use this agent for senior-level full-stack work that spans understanding complex systems, scaffolding new solution areas, and implementing advanced cross-layer code with strong attention to structure, integrations, and long-term maintainability."
+config_file = "agents/code/full-stack-developer.toml"
+
+[agents.maf_developer]
+description = "Use this agent for complex Microsoft Agent Framework development, including agent composition, orchestration, tool integration, memory, copilot integration, and voice-agent implementation."
+config_file = "agents/code/maf-developer.toml"
+
+[agents.ui_designer]
+description = "Use this agent to design modern, responsive web and app experiences, refine UX direction, and validate interface behavior through UI-focused testing."
+config_file = "agents/code/ui-designer.toml"
+
+[agents.email_calendar_supervisor]
+description = "Coordinate a Phase 1 read-only Gmail and Calendar run into correlated local state and one Markdown brief."
+config_file = "agents/email-manager/email-calendar-supervisor.toml"
+
+[agents.recruiter_triage_agent]
+description = "Classify bounded Gmail recruiter leads with explainable trust, fit, risk, and human-review recommendations."
+config_file = "agents/email-manager/recruiter-triage-agent.toml"
+
+[agents.client_ops_monitor_agent]
+description = "Identify urgent client and business-operations signals from bounded Gmail reads for human review."
+config_file = "agents/email-manager/client-ops-monitor-agent.toml"
+
+[agents.calendar_coordinator_agent]
+description = "Read and classify bounded Calendar events and detect conflicts without event changes."
+config_file = "agents/email-manager/calendar-coordinator-agent.toml"
+
+[agents.daily_briefing_agent]
+description = "Render a deterministic Phase 1 Markdown brief from correlated local state without connector access."
+config_file = "agents/email-manager/daily-briefing-agent.toml"
+
+# PROJECT TRUST
+
+[projects.'c:\users\justin\source\local-rag']
+trust_level = "trusted"
+
+# FEATURES / FLAGS
+
+[features]
+suppress_unstable_features_warning = true
+
+multi_agent_v2=true
+# multi_agent = true ## DEPRECIATED
+shell_tool = true      
+
+# SYSTEM / ENVIRONMENT
+
+allow_login_shell = true
+
+[windows]
+sandbox = "elevated"
+
+# MCP
+
+[mcp_servers.microsoft_learn]
+url = "https://learn.microsoft.com/api/mcp"
+
+[mcp_servers.local_rag]
+url = "http://127.0.0.1:5198/mcp"
+bearer_token_env_var = "LOCALRAG_MCP_TOKEN"
+enabled = true
+required = false
+startup_timeout_sec = 20.0
+tool_timeout_sec = 30.0
+
+# [mcp_servers.codebase-memory-mcp]

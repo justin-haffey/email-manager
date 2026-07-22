@@ -1,0 +1,7 @@
+interface:
+  display_name: "Gmail Read-Only Intake"
+  short_description: "Bounded Gmail intake with safe classification"
+  default_prompt: "Use $gmail-read-only-intake to read a bounded Gmail view and return minimized, explainable Phase 1 thread records."
+
+policy:
+  allow_implicit_invocation: true

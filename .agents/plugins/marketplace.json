@@ -1,0 +1,19 @@
+{
+  "name": "local",
+  "plugins": [
+    {
+      "name": "swe-process",
+      "source": {
+        "source": "local",
+        "path": "./plugins/swe-process"
+      }
+    },
+    {
+      "name": "local-rag-skills",
+      "source": {
+        "source": "local",
+        "path": "./plugins/local-rag-skills"
+      }
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+interface:
+  display_name: "Calendar Read-Only Intake"
+  short_description: "Bounded event intake and safe conflict detection"
+  default_prompt: "Use $calendar-read-only-intake to read a bounded upcoming-event window and return minimized, explainable Phase 1 event and conflict records."
+
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,4 @@
+.codex/state/**
+!.codex/state/.gitkeep
+.codebase-memory/*
+

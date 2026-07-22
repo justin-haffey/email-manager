@@ -1,0 +1,10 @@
+interface:
+  display_name: "Local Correlated State"
+  short_description: "Persist minimized replay-safe local state"
+  default_prompt: "Use $local-correlated-state to validate and atomically commit normalized Phase 1 records beneath my .codex/state root."
+
+policy:
+  allow_implicit_invocation: true
+
+dependencies:
+  tools: []

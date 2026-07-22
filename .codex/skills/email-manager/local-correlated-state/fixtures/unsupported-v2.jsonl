@@ -1,0 +1,1 @@
+{"schema_version":"2","record_type":"run","source":"coordinator","source_id":"future-run","observed_at":"2026-07-21T12:00:00Z","data":{"status":"complete","sources":{"gmail":"complete","google_calendar":"complete"}}}

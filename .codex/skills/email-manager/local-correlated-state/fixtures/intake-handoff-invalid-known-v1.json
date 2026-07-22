@@ -1,0 +1,33 @@
+{
+  "schema_version": "intake-handoff-v1",
+  "run_id": "run-invalid-known",
+  "observed_at": "2026-07-21T12:00:00-04:00",
+  "gmail": { "status": "complete", "warnings": [], "threads": [] },
+  "google_calendar": {
+    "status": "complete",
+    "warnings": [],
+    "events": [
+      {
+        "source": "google_calendar",
+        "calendar_id": "cal-primary-synthetic",
+        "event_id": "ce-invalid-known",
+        "instance_key": null,
+        "title": "Known interview",
+        "start_original": "2026-07-22T10:00:00-04:00",
+        "end_original": null,
+        "timezone": "America/New_York",
+        "is_all_day": false,
+        "priority": "high",
+        "response_status": "needsAction",
+        "classification": "interview",
+        "reasons": ["interview_signal"],
+        "risks": [],
+        "sensitivity": "private",
+        "review_status": "needs_human_review",
+        "human_review_required": true,
+        "conflict_status": "none",
+        "cancelled": false
+      }
+    ]
+  }
+}

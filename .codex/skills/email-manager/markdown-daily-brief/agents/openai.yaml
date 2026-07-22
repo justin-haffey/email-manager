@@ -1,0 +1,10 @@
+interface:
+  display_name: "Markdown Daily Brief"
+  short_description: "Render a safe deterministic local daily brief"
+  default_prompt: "Use $markdown-daily-brief to render a local Phase 1 brief from correlated state beneath my .codex/state root."
+
+policy:
+  allow_implicit_invocation: true
+
+dependencies:
+  tools: []
