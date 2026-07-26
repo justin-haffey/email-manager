@@ -15,16 +15,6 @@ This repository uses `.swe/` as the durable, reviewable record of software-engin
     PLAN-##-PHASE#-short-name.md
   04-FEATURE/       # Independently implementable feature plans
     FEATURE-##-feature-name.md
-
-plugins/swe-process/skills/
-  swe-design/references/
-    DESIGN-TEMPLATE.md
-    ADR-###-TEMPLATE.md
-  swe-plan/references/
-    PLAN-##-PHASE#-TEMPLATE.md
-    FEATURE-##-TEMPLATE.md
-  swe-feature/references/
-    FEATURE-##-TEMPLATE.md
 ```
 
 The skill-local template files are immutable sources. Copy the exact source template into its matching `.swe/` destination, replace its template note and placeholders, and never create deliverables in a `references/` directory or edit a template to represent project-specific work.
